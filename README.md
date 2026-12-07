@@ -53,7 +53,7 @@ My development approach focuses on clean architecture, scalability, maintainable
 
 # 📱 Hybrid Mobile App Development
 
-## Ionic Framework + Angular
+## Ionic Framework + Angular / Reactjs
 
 - Ionic Angular Application Development
 - Android & iOS App Deployment
