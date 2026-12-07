@@ -53,9 +53,9 @@ My development approach focuses on clean architecture, scalability, maintainable
 
 # 📱 Hybrid Mobile App Development
 
-## Ionic Framework + Angular / Reactjs
+## Ionic Framework + Angular / ReactJS
 
-- Ionic Angular Application Development
+- Ionic Angular/ReactJS Application Development
 - Android & iOS App Deployment
 - Progressive Web Apps (PWA)
 - Capacitor & Cordova Integrations
