@@ -23,7 +23,7 @@ My development approach focuses on clean architecture, scalability, maintainable
 - PHP
 - REST API Development
 - Multi-Tenant SaaS Architecture
-- MySQL Database Design & Optimization
+- MySQL/PostgreSQL Database Design & Optimization
 - Queue Jobs & Background Processing
 - Scheduled Jobs & Automation
 - Authentication & Authorization
@@ -152,6 +152,7 @@ Worked on production-grade hybrid mobile applications used in real event managem
 - EventPro Event Manager App
 - EventPro Entry Manager App
 - WooCommerce & Tickera API integrations
+- Payment Gateway Integration
 - RFID-based wallet implementation
 - Feature development & maintenance
 - Performance optimization
@@ -159,7 +160,7 @@ Worked on production-grade hybrid mobile applications used in real event managem
 
 ### Platforms
 
-Ionic Framework • Angular • Capacitor • Cordova • Custom REST APIs • WordPress • WooCommerce • Android • iOS • PWA
+Ionic Framework • Angular • Reactjs • Capacitor • Cordova • Custom REST APIs • WordPress • WooCommerce • Android • iOS • PWA
 
 ---
 
